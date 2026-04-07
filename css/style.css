@@ -569,22 +569,13 @@ html {
     background: linear-gradient(135deg, var(--light-bg), #f8f9fa);
 }
 
-.contact-wrapper {
-  display: grid;
-  grid-template-columns: 1fr 1fr; /* 50:50 유지 */
-  gap: 1.2rem;
-  max-width: 1000px;
-  margin: 0 auto;
-  align-items: stretch;
-}
-
-.contact-map iframe {
+/* .contact-map iframe {
     width: 100%;
     height: 260px;
     border: 0;
     border-radius: 10px;
     box-shadow: var(--shadow-md);
-}
+} */
 
 .contact-info {
     padding: 2rem;
@@ -595,8 +586,9 @@ html {
 
 /* Override contact layout for equal heights */
 .contact-wrapper {
-    display: grid;
-    grid-template-columns: 1fr 1.6fr;
+    /* display: grid;
+    grid-template-columns: 1fr 1.6fr; */
+    display: block;
     gap: 2rem;
     max-width: 1300px;
     margin: 0 auto;
@@ -608,14 +600,14 @@ html {
     height: 100%;
 }
 
-.contact-map iframe {
+/* .contact-map iframe {
     width: 100%;
     height: 100%;
     min-height: 280px;
     border: 0;
     border-radius: 10px;
     box-shadow: var(--shadow-md);
-}
+} */
 
 .contact-info {
     display: flex;
@@ -1413,9 +1405,21 @@ html {
         font-size: 0.85rem;
     }
 
+    .contact {
+        padding: 40px 20px 80px;
+    }
+
     .contact-wrapper {
         gap: 1.5rem;
+        grid-template-columns: 1fr;
     }
+
+    .contact-item {
+        grid-template-columns: 1fr;
+        gap: 0.3rem;
+        margin-bottom: 1rem;
+    }
+
 
     .social-links {
         justify-content: center;
